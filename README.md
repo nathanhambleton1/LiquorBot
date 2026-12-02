@@ -657,3 +657,7 @@ to the maintenance topic or press the hardware **RESET** button.
 
 *Enjoy your perfectly poured cocktails!* 🥂
 
+
+## License
+
+[MIT](LICENSE)
